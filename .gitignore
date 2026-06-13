@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment variables (rahasia, jangan upload!)
+.env
+.env.local
+
+# File database lokal (versi lama/offline)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
